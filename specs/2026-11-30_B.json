@@ -1,0 +1,117 @@
+{
+ "id": "2026-11-30_B_local",
+ "tag": "LOCAL *SPOTS*",
+ "hook": 4,
+ "lesson": "",
+ "story_plan": {
+  "type": "single",
+  "frames": [
+   1
+  ]
+ },
+ "music": {
+  "ig_audio": "Man I Need - Olivia Dean",
+  "ig_audio_source": "Billboard Global 200, week of Nov. 21, 2026 (#11): https://ca.billboard.com/charts/billboard-global-200/2026-11-21",
+  "ig_audio_backup": "Training Season - Dua Lipa",
+  "tiktok": "auto"
+ },
+ "source": "NJ Transit station pages, rider guide and timetable; Montclair Township commuter parking page; Wikipedia (Nov. 2026)",
+ "slides": [
+  {
+   "type": "cover",
+   "eyebrow": "A secret you'll wish you knew sooner:",
+   "lines": [
+    "MONTCLAIR",
+    "HAS 6",
+    "~TRAIN",
+    "~STATIONS"
+   ],
+   "sub": "Moving to Montclair? Swipe for 3 of them and what each one means for your commute.",
+   "source": "njtransit.com timetable; Wikipedia (Nov. 2026)"
+  },
+  {
+   "type": "place",
+   "num": "1",
+   "kind": "Train",
+   "title": "Bay Street",
+   "meta": "Bay St near Glenridge Ave",
+   "chips": [
+    "All trains stop",
+    "Accessible station",
+    "$7 weekday parking"
+   ],
+   "body": "Every Montclair-Boonton Line train stops here, and NJ Transit lists it as accessible. The lot at Pine St and Bloomfield Ave has 251 spaces: $7 a weekday or $100 a month.",
+   "scene": "train",
+   "variant": 0,
+   "source": "njtransit.com; Wikipedia (Nov. 2026)"
+  },
+  {
+   "type": "place",
+   "num": "2",
+   "kind": "Train",
+   "title": "Walnut Street",
+   "meta": "Walnut St & Depot Sq",
+   "chips": [
+    "4 commuter lots",
+    "$5/day parking",
+    "Ticket machine only"
+   ],
+   "body": "A Montclair-Boonton Line stop with four lots around Walnut St, Depot Sq and Label St. Parking is $5 a day or $360 for six months. There's no ticket agent, just one machine.",
+   "scene": "parking",
+   "variant": 0,
+   "source": "njtransit.com (Nov. 2026)"
+  },
+  {
+   "type": "place",
+   "num": "3",
+   "kind": "Train",
+   "title": "Upper Montclair",
+   "meta": "Bellevue Ave & N Mountain Ave",
+   "chips": [
+    "2 commuter lots",
+    "$5/day parking",
+    "Ticket machine only"
+   ],
+   "body": "A Montclair-Boonton Line stop on Bellevue Ave. Two lots, at Bellevue and N Mountain Ave and at Cooper Ave and Valley Rd, charge $5 a day or $360 for six months.",
+   "scene": "train",
+   "variant": 2,
+   "source": "njtransit.com (Nov. 2026)"
+  },
+  {
+   "type": "route",
+   "eyebrow": "Plan the commute",
+   "title": "3 stations, one line",
+   "stops": [
+    {
+     "name": "Bay Street",
+     "where": "Bay St"
+    },
+    {
+     "name": "Walnut Street",
+     "where": "Walnut St"
+    },
+    {
+     "name": "Upper Montclair",
+     "where": "Bellevue Ave"
+    }
+   ],
+   "tip": "Commuter lot permits here are wait-listed. On home tours, time the walk to the station.",
+   "source": "montclairnjusa.org; njtransit.com (Nov. 2026)"
+  }
+ ],
+ "caption": "Montclair has 6 train stations, all on NJ Transit's Montclair-Boonton Line.\nHere are 3 of them, with parking basics for each.\nWhich one would you live closest to?\n\nClick the link in my bio.\n\n#NJRealEstate #FirstTimeHomeBuyer #NewJerseyHomes #MontclairNJ #NJTransit\n\nTherm The Realtor | eXp Realty",
+ "threads_caption": "Montclair has 6 train stations, all on NJ Transit's Montclair-Boonton Line. Here are 3 of them, with parking basics for each. Which one would you live closest to?\n\nClick the link in my bio.\n\nTherm The Realtor | eXp Realty",
+ "sources": [
+  "https://www.njtransit.com/station/bay-street-station",
+  "https://njtransit.com/station/walnut-street-station",
+  "https://www.njtransit.com/station/upper-montclair-station",
+  "https://content.njtransit.com/pdf/schedules/rail/BNTN",
+  "https://content.njtransit.com/sites/default/files/marketing/website/pdf/R0030-MontclairBoonton-Rider_Guide_2nd.pdf",
+  "https://www.njtransit.com/press-releases/nj-transit-announces-start-montclair-weekend-service",
+  "https://montclair.hosted.civiclive.com/residents/parking___transportation/commuter_parking",
+  "https://en.wikipedia.org/wiki/Montclair%E2%80%93Boonton_Line",
+  "https://en.wikipedia.org/wiki/Montclair_State_University_station",
+  "https://en.wikipedia.org/wiki/Bay_Street_station",
+  "https://en.wikipedia.org/wiki/Walnut_Street_station_(NJ_Transit)"
+ ]
+}
