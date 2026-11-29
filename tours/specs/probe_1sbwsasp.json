@@ -2,5 +2,7 @@
  "id": "probe_1sbwsasp",
  "drive_file_id": "1sbwsaspgjZiOnSL3aDwsH3keMhrCIwH8",
  "drive_title": "A9F5C9B8-E40C-4588-B079-475042D42900.mp4",
- "status": "probe"
+ "status": "probed",
+ "frames": "tours/probes/probe_1sbwsasp_frames.jpg",
+ "source_duration_s": 32.0
 }
