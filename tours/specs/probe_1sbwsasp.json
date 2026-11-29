@@ -2,7 +2,8 @@
  "id": "probe_1sbwsasp",
  "drive_file_id": "1sbwsaspgjZiOnSL3aDwsH3keMhrCIwH8",
  "drive_title": "A9F5C9B8-E40C-4588-B079-475042D42900.mp4",
- "status": "probed",
+ "status": "duplicate",
  "frames": "tours/probes/probe_1sbwsasp_frames.jpg",
- "source_duration_s": 32.0
+ "source_duration_s": 32.0,
+ "note": "Duplicate of 2026-11-23 T (Tinton Falls): same white gambrel house; this cut's cover reads FULLY RENOVATED / $41,965 / TINTON FALLS, NJ / 65 MINUTES TO NYC / 4 BEDROOMS | 2.1 BATHROOMS. Checked 2026-11-29 for 2026-11-30 T."
 }

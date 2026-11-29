@@ -2,7 +2,8 @@
  "id": "probe_1_aHrf7V",
  "drive_file_id": "1_aHrf7VUtPvsnmLISll2YbcVDTMtRSyn",
  "drive_title": "7A1A9B3A-658D-4A7F-9A8A-72009ABFAF49.mp4",
- "status": "probed",
+ "status": "duplicate",
  "frames": "tours/probes/probe_1_aHrf7V_frames.jpg",
- "source_duration_s": 45.8
+ "source_duration_s": 45.8,
+ "note": "Duplicate of 2026-11-22 T (143 Brahma Ave, Bridgewater): house number 143 on the door, same staircase balusters and oak floors. No cover text on this edit. Checked 2026-11-29 for 2026-11-30 T."
 }

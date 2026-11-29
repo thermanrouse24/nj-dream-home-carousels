@@ -2,7 +2,8 @@
  "id": "probe_1uNt7Sgg",
  "drive_file_id": "1uNt7Sgg1xI70y4YDZjJn0pUJCkuWubBO",
  "drive_title": "A2028FC0-33D0-45F9-9DE7-585CB6681D34.mp4",
- "status": "probed",
+ "status": "duplicate",
  "frames": "tours/probes/probe_1uNt7Sgg_frames.jpg",
- "source_duration_s": 48.3
+ "source_duration_s": 48.3,
+ "note": "Duplicate of 2026-11-15 T (85 Pine Brook Rd, Montville): house number 85, same black railing, stone wall and gravel yard. No cover text on this edit. Checked 2026-11-29 for 2026-11-30 T."
 }
