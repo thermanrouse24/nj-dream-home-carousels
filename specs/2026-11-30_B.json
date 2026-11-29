@@ -26,8 +26,8 @@
     "~TRAIN",
     "~STATIONS"
    ],
-   "sub": "Moving to Montclair? Swipe for 3 of them and what each one means for your commute.",
-   "source": "njtransit.com timetable; Wikipedia (Nov. 2026)"
+   "sub": "Moving to Montclair? Commuter lot permits here are wait-listed, so the station you live near matters. Swipe for 3.",
+   "source": "njtransit.com timetable; montclairnjusa.org; Wikipedia (Nov. 2026)"
   },
   {
    "type": "place",
@@ -66,7 +66,7 @@
    "num": "3",
    "kind": "Train",
    "title": "Upper Montclair",
-   "meta": "Bellevue Ave & N Mountain Ave",
+   "meta": "Bellevue Ave",
    "chips": [
     "2 commuter lots",
     "$5/day parking",
