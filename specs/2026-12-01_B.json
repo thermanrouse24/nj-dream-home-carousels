@@ -1,7 +1,7 @@
 {
  "id": "2026-12-01_B_local",
  "tag": "LOCAL *SPOTS*",
- "hook": 3,
+ "hook": 26,
  "lesson": "",
  "story_plan": {
   "type": "multi",
@@ -22,7 +22,7 @@
  "slides": [
   {
    "type": "cover",
-   "eyebrow": "This will change how you see Rahway:",
+   "eyebrow": "You don't need a car. You need Irving St:",
    "lines": [
     "3 STOPS ON",
     "ONE STREET",
