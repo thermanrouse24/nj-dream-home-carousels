@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-01_C_moneymoves",
+ "tag": "BUYER *MISTAKES*",
+ "style": "cartoon",
+ "hook": 29,
+ "lesson": "",
+ "story_plan": {
+  "type": "single",
+  "frames": [
+   1
+  ]
+ },
+ "music": {
+  "ig_audio": "Coming Up Roses - Harry Styles",
+  "ig_audio_source": "https://creativedisc.com/2026/11/billboard-hot-100-28-november-2026/ (Billboard Hot 100 dated Nov. 28, 2026)",
+  "ig_audio_backup": "I Just Might - Bruno Mars",
+  "tiktok": "auto"
+ },
+ "source": "Fannie Mae Selling Guide; CFPB (Nov. 2026)",
+ "slides": [
+  {
+   "type": "cover",
+   "scene": "savings",
+   "variant": 0,
+   "eyebrow": "You might be doing this without realizing it",
+   "lines": [
+    "4 MONEY MOVES",
+    "THAT CAN",
+    "~STALL YOUR",
+    "~MORTGAGE"
+   ],
+   "sub": "Your loan is checked until closing day.",
+   "source": "Fannie Mae Selling Guide; CFPB (Nov. 2026)"
+  },
+  {
+   "type": "stat",
+   "label": "WHAT COUNTS AS A LARGE DEPOSIT",
+   "value": "50%",
+   "body": "On a Fannie Mae loan, one deposit over 50% of your monthly qualifying income is large. If you need that money to buy, the lender must document where it came from.",
+   "source": "Fannie Mae Selling Guide B3-4.2-02, Depository Accounts"
+  },
+  {
+   "type": "text",
+   "eyebrow": "Number 2",
+   "title": "Big buys on credit",
+   "body": "Your lender may check your credit again just before you close. The CFPB says even financing a new refrigerator could make it harder to get a mortgage.",
+   "source": "CFPB, Your home loan toolkit (Aug. 2015); Ask CFPB (reviewed Dec. 2024)"
+  },
+  {
+   "type": "text",
+   "eyebrow": "Number 3",
+   "title": "Switching jobs quietly",
+   "body": "For job income, Fannie Mae has the lender re-check your job within 10 business days of closing. Talk to your lender before you change jobs.",
+   "source": "Fannie Mae Selling Guide B3-3.1-04, Verbal Verification of Employment"
+  },
+  {
+   "type": "text",
+   "eyebrow": "Number 4",
+   "title": "Co-signing someone's loan",
+   "body": "A debt you co-sign can count in your debt-to-income. A Fannie Mae lender may leave it out with 12 months of proof the other person paid on time. Talk to a licensed lender for your numbers.",
+   "source": "Fannie Mae Selling Guide B3-6-05, Monthly Debt Obligations"
+  }
+ ],
+ "caption": "You might be doing one of these without realizing it. Your loan is still being checked until closing day.\n\n1. A large deposit with no paper trail\n2. Big buys on credit before you close\n3. Changing jobs without telling your lender\n4. Co-signing someone else's loan\n\nTalk to a licensed lender for your numbers.\n\nClick the link in my bio.\n\n#NJRealEstate #FirstTimeHomeBuyer #NewJerseyHomes #MortgageTips #HomeBuyingTips\n\nTherm The Realtor | eXp Realty",
+ "threads_caption": "You might be doing one of these without realizing it: a large deposit with no paper trail, big buys on credit, a quiet job change, or co-signing someone else's loan. Your loan is still being checked until closing day.\n\nTalk to a licensed lender for your numbers.\n\nClick the link in my bio.\n\nTherm The Realtor | eXp Realty",
+ "sources": [
+  "https://selling-guide.fanniemae.com/sel/b3-4.2-02/depository-accounts",
+  "https://files.consumerfinance.gov/f/documents/cfpb_your-home-loan-toolkit_print.pdf",
+  "https://www.consumerfinance.gov/ask-cfpb/when-will-my-lender-run-or-obtain-a-copy-of-my-credit-report-en-322/",
+  "https://selling-guide.fanniemae.com/sel/b3-3.1-04/verbal-verification-employment",
+  "https://selling-guide.fanniemae.com/sel/b3-6-05/monthly-debt-obligations"
+ ]
+}

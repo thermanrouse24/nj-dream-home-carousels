@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-01_B_local",
+ "tag": "LOCAL *SPOTS*",
+ "hook": 3,
+ "lesson": "",
+ "story_plan": {
+  "type": "multi",
+  "frames": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "music": {
+  "ig_audio": "Dance With Me - Bruno Mars",
+  "ig_audio_source": "https://creativedisc.com/2026/11/billboard-hot-100-28-november-2026/ (Billboard Hot 100 dated Nov. 28, 2026)",
+  "ig_audio_backup": "Animal - KATSEYE",
+  "tiktok": "auto"
+ },
+ "source": "cofbx.com; cafemelao.com; rahwayishappening.com; Jersey Digs; njtransit.com (Nov. 2026)",
+ "slides": [
+  {
+   "type": "cover",
+   "eyebrow": "This will change how you see Rahway:",
+   "lines": [
+    "3 COFFEE",
+    "STOPS NEAR",
+    "~THE TRAIN",
+    "~STATION"
+   ],
+   "sub": "Moving to Rahway? Two are on Irving St and one is on Main St. Swipe for all 3.",
+   "source": "njtransit.com; Jersey Digs (Nov. 2026)"
+  },
+  {
+   "type": "place",
+   "num": "1",
+   "kind": "Coffee",
+   "title": "The Coffee Box",
+   "meta": "1465 Irving St",
+   "chips": [
+    "Open daily",
+    "Home-baked goods",
+    "Indoor + outdoor seats"
+   ],
+   "body": "Coffee and espresso, organic tea, hot chocolate and home-baked goods. Take-out, curbside, local delivery, or sit inside or outside.",
+   "scene": "coffee",
+   "variant": 0,
+   "source": "cofbx.com/locations (Nov. 2026)"
+  },
+  {
+   "type": "place",
+   "num": "2",
+   "kind": "Coffee",
+   "title": "Melao Cafe & Creamery",
+   "meta": "1425 Irving St",
+   "chips": [
+    "Coffee + matcha",
+    "Rolled ice cream"
+   ],
+   "body": "Coffee, matcha, chai, waffles and rolled ice cream. Free poetry night Sat., Dec. 12, 6 to 9 PM.",
+   "scene": "coffee",
+   "variant": 1,
+   "source": "cafemelao.com; rahwayishappening.com (Nov. 2026)"
+  },
+  {
+   "type": "place",
+   "num": "3",
+   "kind": "Coffee",
+   "title": "Wholly Cow",
+   "meta": "1542 Main St",
+   "chips": [
+    "Coffee + gelato",
+    "Opened 2023",
+    "Inside The Mint"
+   ],
+   "body": "Gelato and locally roasted coffee on the ground floor of The Mint. The menu has cappuccino and cold brew.",
+   "scene": "coffee",
+   "variant": 2,
+   "source": "Jersey Digs (Aug. 2023); MyCentralJersey (Jul. 2023); rahwayishappening.com (Aug. 2026)"
+  },
+  {
+   "type": "route",
+   "eyebrow": "Plan your coffee walk",
+   "title": "3 stops, 2 streets",
+   "stops": [
+    {
+     "name": "The Coffee Box",
+     "where": "Irving St"
+    },
+    {
+     "name": "Melao",
+     "where": "Irving St"
+    },
+    {
+     "name": "Wholly Cow",
+     "where": "Main St"
+    }
+   ],
+   "tip": "Rahway station is on Milton Ave, on 2 NJ Transit lines: Northeast Corridor and North Jersey Coast.",
+   "source": "njtransit.com (Nov. 2026)"
+  }
+ ],
+ "caption": "Rahway has 3 coffee stops near the train station: two on Irving St and one on Main St.\nCoffee, matcha, rolled ice cream and gelato, all in one short walk.\nWhich one are you trying first?\n\nClick the link in my bio.\n\n#NJRealEstate #FirstTimeHomeBuyer #NewJerseyHomes #RahwayNJ #UnionCountyNJ\n\nTherm The Realtor | eXp Realty",
+ "threads_caption": "Rahway has 3 coffee stops near the train station: two on Irving St and one on Main St. Coffee, matcha, rolled ice cream and gelato, all in one short walk. Which one are you trying first?\n\nClick the link in my bio.\n\nTherm The Realtor | eXp Realty",
+ "sources": [
+  "https://www.cofbx.com/locations/",
+  "https://www.cafemelao.com/",
+  "https://rahwayishappening.com/venue/melao-cafe-creamery",
+  "https://jerseydigs.com/wholly-cow-rahway/",
+  "https://rahwayishappening.com/directory/wholly-cow",
+  "https://www.njtransit.com/station/rahway-station"
+ ]
+}
