@@ -22,14 +22,14 @@
    "type": "cover",
    "scene": "savings",
    "variant": 0,
-   "eyebrow": "You might be doing this without realizing it",
+   "eyebrow": "Doing this without realizing it?",
    "lines": [
     "4 MONEY MOVES",
     "THAT CAN",
     "~STALL YOUR",
     "~MORTGAGE"
    ],
-   "sub": "Your loan is checked until closing day.",
+   "sub": "Lenders can re-check you before closing.",
    "source": "Fannie Mae Selling Guide; CFPB (Nov. 2026)"
   },
   {

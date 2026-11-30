@@ -18,19 +18,19 @@
   "ig_audio_backup": "Animal - KATSEYE",
   "tiktok": "auto"
  },
- "source": "cofbx.com; cafemelao.com; rahwayishappening.com; Jersey Digs; njtransit.com (Nov. 2026)",
+ "source": "cofbx.com; cafemelao.com; rahwayishappening.com; ucpac.org; njtransit.com (Nov. 2026)",
  "slides": [
   {
    "type": "cover",
    "eyebrow": "This will change how you see Rahway:",
    "lines": [
-    "3 COFFEE",
-    "STOPS NEAR",
-    "~THE TRAIN",
-    "~STATION"
+    "3 STOPS ON",
+    "ONE STREET",
+    "~BY THE",
+    "~NYC TRAIN"
    ],
-   "sub": "Moving to Rahway? Two are on Irving St and one is on Main St. Swipe for all 3.",
-   "source": "njtransit.com; Jersey Digs (Nov. 2026)"
+   "sub": "Moving to Rahway? Two coffee spots and a 1920s theater, all on Irving St. Swipe for all 3.",
+   "source": "njtransit.com; ucpac.org; cofbx.com (Nov. 2026)"
   },
   {
    "type": "place",
@@ -66,49 +66,48 @@
   {
    "type": "place",
    "num": "3",
-   "kind": "Coffee",
-   "title": "Wholly Cow",
-   "meta": "1542 Main St",
+   "kind": "Theater",
+   "title": "UCPAC",
+   "meta": "1601 Irving St",
    "chips": [
-    "Coffee + gelato",
-    "Opened 2023",
-    "Inside The Mint"
+    "Since the 1920s",
+    "Free show Dec. 13"
    ],
-   "body": "Gelato and locally roasted coffee on the ground floor of The Mint. The menu has cappuccino and cold brew.",
-   "scene": "coffee",
-   "variant": 2,
-   "source": "Jersey Digs (Aug. 2023); MyCentralJersey (Jul. 2023); rahwayishappening.com (Aug. 2026)"
+   "body": "The Union County Performing Arts Center opened in the 1920s as the Rahway Theater. Two Nutcrackers by the NJ Youth Symphony is free here Sun., Dec. 13, 2 PM.",
+   "scene": "theater",
+   "variant": 0,
+   "source": "ucpac.org/events (Nov. 2026); Wikipedia"
   },
   {
    "type": "route",
-   "eyebrow": "Plan your coffee walk",
-   "title": "3 stops, 2 streets",
+   "eyebrow": "Plan your Irving St walk",
+   "title": "3 stops, 1 street",
    "stops": [
     {
      "name": "The Coffee Box",
-     "where": "Irving St"
+     "where": "1465 Irving St"
     },
     {
      "name": "Melao",
-     "where": "Irving St"
+     "where": "1425 Irving St"
     },
     {
-     "name": "Wholly Cow",
-     "where": "Main St"
+     "name": "UCPAC",
+     "where": "1601 Irving St"
     }
    ],
    "tip": "Rahway station is on Milton Ave, on 2 NJ Transit lines: Northeast Corridor and North Jersey Coast.",
    "source": "njtransit.com (Nov. 2026)"
   }
  ],
- "caption": "Rahway has 3 coffee stops near the train station: two on Irving St and one on Main St.\nCoffee, matcha, rolled ice cream and gelato, all in one short walk.\nWhich one are you trying first?\n\nClick the link in my bio.\n\n#NJRealEstate #FirstTimeHomeBuyer #NewJerseyHomes #RahwayNJ #UnionCountyNJ\n\nTherm The Realtor | eXp Realty",
- "threads_caption": "Rahway has 3 coffee stops near the train station: two on Irving St and one on Main St. Coffee, matcha, rolled ice cream and gelato, all in one short walk. Which one are you trying first?\n\nClick the link in my bio.\n\nTherm The Realtor | eXp Realty",
+ "caption": "Rahway has 3 easy stops on Irving St, by the train to NYC.\nTwo coffee spots and a theater from the 1920s, all on one street.\nWhich one are you trying first?\n\nClick the link in my bio.\n\n#NJRealEstate #FirstTimeHomeBuyer #NewJerseyHomes #RahwayNJ #UnionCountyNJ\n\nTherm The Realtor | eXp Realty",
+ "threads_caption": "Rahway has 3 easy stops on Irving St, by the train to NYC: two coffee spots and a theater from the 1920s. Which one are you trying first?\n\nClick the link in my bio.\n\nTherm The Realtor | eXp Realty",
  "sources": [
   "https://www.cofbx.com/locations/",
   "https://www.cafemelao.com/",
   "https://rahwayishappening.com/venue/melao-cafe-creamery",
-  "https://jerseydigs.com/wholly-cow-rahway/",
-  "https://rahwayishappening.com/directory/wholly-cow",
-  "https://www.njtransit.com/station/rahway-station"
+  "https://www.njtransit.com/station/rahway-station",
+  "https://ucpac.org/events/",
+  "https://en.wikipedia.org/wiki/Union_County_Performing_Arts_Center"
  ]
 }
