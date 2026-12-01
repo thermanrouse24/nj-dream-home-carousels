@@ -11,5 +11,6 @@
  "approved_by": "Therm",
  "queued_at": "2026-11-24T01:25:02-05:00",
  "claimed_at": "2026-12-01T10:16:14.863391+00:00",
- "publish_called": false
+ "publish_called": true,
+ "result": {}
 }
