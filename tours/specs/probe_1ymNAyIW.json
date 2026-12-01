@@ -2,7 +2,8 @@
  "id": "probe_1ymNAyIW",
  "drive_file_id": "1ymNAyIW07XLkCDkfbuIgjs0ZMDgpBU61",
  "drive_title": "711A0F34-2A8A-4724-994F-E6660E89B60B.mp4",
- "status": "probed",
+ "status": "needs_name",
  "frames": "tours/probes/probe_1ymNAyIW_frames.jpg",
- "source_duration_s": 39.5
+ "source_duration_s": 39.5,
+ "note": "Probed Dec 1 2026: no cover text, address, sign or house number readable in any frame. Therm: please rename the file \"Address, Town\"."
 }
