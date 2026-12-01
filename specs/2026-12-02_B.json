@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-02_B_local",
+ "tag": "LOCAL *SPOTS*",
+ "hook": 7,
+ "lesson": "",
+ "story_plan": {
+  "type": "full",
+  "frames": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "music": {
+  "ig_audio": "Patient Zero - Taylor Swift",
+  "ig_audio_source": "https://www.officialcharts.com/charts/billboard-hot-100-chart/",
+  "ig_audio_backup": "Housewife - Tate McRae",
+  "tiktok": "auto"
+ },
+ "source": "southandpine.com; opentable.com (2026)",
+ "slides": [
+  {
+   "type": "cover",
+   "eyebrow": "Never skip this on a Morristown weekend",
+   "lines": [
+    "NEW TO MORRISTOWN?",
+    "3 BRUNCH STOPS,",
+    "~1 IS ACROSS FROM",
+    "~THE TRAIN"
+   ],
+   "sub": "All 3 serve brunch on weekends. Swipe for the spots, plus a map.",
+   "source": "southandpine.com; opentable.com (2026)"
+  },
+  {
+   "type": "place",
+   "num": "1",
+   "kind": "Brunch",
+   "title": "South+Pine",
+   "meta": "90 South St",
+   "chips": [
+    "Sat-Sun brunch 11-3",
+    "Buttermilk pancakes",
+    "Next to MPAC"
+   ],
+   "body": "A seasonal American menu made with ingredients from local farms. It's next door to the Mayo Performing Arts Center.",
+   "scene": "brunch",
+   "variant": 0,
+   "source": "southandpine.com (2026)"
+  },
+  {
+   "type": "place",
+   "num": "2",
+   "kind": "Brunch",
+   "title": "End of Elm",
+   "meta": "140 Morris St",
+   "chips": [
+    "Sat and Sun brunch",
+    "11:30 AM to 3 PM",
+    "Across from the train"
+   ],
+   "body": "Small plates and craft cocktails, right across from the Morristown train station. Brunch runs Saturday and Sunday.",
+   "scene": "brunch",
+   "variant": 1,
+   "source": "opentable.com, End of Elm (2026)"
+  },
+  {
+   "type": "place",
+   "num": "3",
+   "kind": "Brunch",
+   "title": "1776 Morristown",
+   "meta": "67 E Park Pl",
+   "chips": [
+    "Weekend brunch",
+    "Opens 11 AM weekends",
+    "Topgolf Swing Suite"
+   ],
+   "body": "An American steakhouse menu on East Park Place. The restaurant also has a Topgolf Swing Suite.",
+   "scene": "brunch",
+   "variant": 2,
+   "source": "opentable.com, 1776 Morristown (2026)"
+  },
+  {
+   "type": "route",
+   "eyebrow": "Before you tour",
+   "title": "Your Morristown brunch map",
+   "stops": [
+    {
+     "name": "South+Pine",
+     "where": "South St"
+    },
+    {
+     "name": "End of Elm",
+     "where": "Morris St"
+    },
+    {
+     "name": "1776 Morristown",
+     "where": "E Park Pl"
+    }
+   ],
+   "tip": "Touring on a weekend? Park once near the Green and walk. All 3 are within about half a mile.",
+   "source": "walkscore.com; opentable.com (2026)"
+  }
+ ],
+ "caption": "Three Morristown brunch stops, and one is right across from the train station. All 3 serve brunch on weekends. Which one would you try first?\n\nClick the link in my bio.\n\n#NJRealEstate #FirstTimeHomeBuyer #NewJerseyHomes #MorristownNJ #MorrisCountyNJ\n\nTherm The Realtor | eXp Realty",
+ "threads_caption": "Three Morristown brunch stops, and one is right across from the train station. All 3 serve brunch on weekends. Which one would you try first?\n\nClick the link in my bio.\n\nTherm The Realtor | eXp Realty",
+ "sources": [
+  "https://southandpine.com/",
+  "https://southandpine.com/menu/",
+  "https://www.morristown-nj.org/business-directory-page/?userid=948",
+  "https://www.mayoarts.org/visitor-info/faqs/",
+  "https://www.opentable.com/r/end-of-elm-morristown",
+  "https://opentable.com/r/1776-morristown",
+  "https://ww2.aaa.com/tripcanvas/restaurant/1776-morristown-AA74078",
+  "https://www.walkscore.com/score/loc/lat=40.79656/lng=-74.48146/"
+ ]
+}
