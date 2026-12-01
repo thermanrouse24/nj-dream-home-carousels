@@ -2,5 +2,7 @@
  "id": "probe_1p3cw8Tb",
  "drive_file_id": "1p3cw8Tb9OtNo8BjsfIxqrBAmZGp_Zcwo",
  "drive_title": "C96AECCE-DC2C-43B0-AEAD-7D59AB2AB8E9.mp4",
- "status": "probe"
+ "status": "probed",
+ "frames": "tours/probes/probe_1p3cw8Tb_frames.jpg",
+ "source_duration_s": 42.3
 }
