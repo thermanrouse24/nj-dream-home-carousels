@@ -15,7 +15,7 @@
   ]
  },
  "music": {
-  "ig_audio": "Patient Zero - Taylor Swift",
+  "ig_audio": "Babydoll - Dominic Fike",
   "ig_audio_source": "https://www.officialcharts.com/charts/billboard-hot-100-chart/",
   "ig_audio_backup": "Housewife - Tate McRae",
   "tiktok": "auto"
@@ -24,14 +24,14 @@
  "slides": [
   {
    "type": "cover",
-   "eyebrow": "Never skip this on a Morristown weekend",
+   "eyebrow": "Never, ever skip brunch in Morristown",
    "lines": [
     "NEW TO MORRISTOWN?",
-    "3 BRUNCH STOPS,",
+    "3 BRUNCH STOPS.",
     "~1 IS ACROSS FROM",
-    "~THE TRAIN"
+    "~THE TRAIN."
    ],
-   "sub": "All 3 serve brunch on weekends. Swipe for the spots, plus a map.",
+   "sub": "All 3 serve brunch on weekends. Swipe for the spots, plus a walking tip.",
    "source": "southandpine.com; opentable.com (2026)"
   },
   {
@@ -41,14 +41,14 @@
    "title": "South+Pine",
    "meta": "90 South St",
    "chips": [
-    "Sat-Sun brunch 11-3",
-    "Buttermilk pancakes",
+    "Sat and Sun brunch",
+    "11 AM to 3 PM",
     "Next to MPAC"
    ],
-   "body": "A seasonal American menu made with ingredients from local farms. It's next door to the Mayo Performing Arts Center.",
+   "body": "A seasonal American menu made with locally sourced ingredients. It's next door to the Mayo Performing Arts Center.",
    "scene": "brunch",
    "variant": 0,
-   "source": "southandpine.com (2026)"
+   "source": "southandpine.com; morristown-nj.org (2026)"
   },
   {
    "type": "place",
@@ -85,7 +85,7 @@
   {
    "type": "route",
    "eyebrow": "Before you tour",
-   "title": "Your Morristown brunch map",
+   "title": "Your Morristown brunch route",
    "stops": [
     {
      "name": "South+Pine",
@@ -100,8 +100,8 @@
      "where": "E Park Pl"
     }
    ],
-   "tip": "Touring on a weekend? Park once near the Green and walk. All 3 are within about half a mile.",
-   "source": "walkscore.com; opentable.com (2026)"
+   "tip": "Touring on a weekend? Park once near the Green and walk to all 3.",
+   "source": "opentable.com; southandpine.com (2026)"
   }
  ],
  "caption": "Three Morristown brunch stops, and one is right across from the train station. All 3 serve brunch on weekends. Which one would you try first?\n\nClick the link in my bio.\n\n#NJRealEstate #FirstTimeHomeBuyer #NewJerseyHomes #MorristownNJ #MorrisCountyNJ\n\nTherm The Realtor | eXp Realty",
@@ -113,7 +113,6 @@
   "https://www.mayoarts.org/visitor-info/faqs/",
   "https://www.opentable.com/r/end-of-elm-morristown",
   "https://opentable.com/r/1776-morristown",
-  "https://ww2.aaa.com/tripcanvas/restaurant/1776-morristown-AA74078",
-  "https://www.walkscore.com/score/loc/lat=40.79656/lng=-74.48146/"
+  "https://ww2.aaa.com/tripcanvas/restaurant/1776-morristown-AA74078"
  ]
 }
