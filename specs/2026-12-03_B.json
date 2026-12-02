@@ -12,7 +12,7 @@
  "music": {
   "ig_audio": "I Just Might - Bruno Mars",
   "ig_audio_source": "https://www.officialcharts.com/charts/billboard-hot-100-chart/ (Billboard Hot 100, chart of 25 Nov - 1 Dec 2026)",
-  "ig_audio_backup": "Santa Tell Me - Ariana Grande",
+  "ig_audio_backup": "Dracula - Tame Impala & JENNIE",
   "tiktok": "auto"
  },
  "source": "teanecknj.gov; bergencountynj.gov; teaneckcreek.org (read Dec 2 2026)",
@@ -21,10 +21,10 @@
    "type": "cover",
    "eyebrow": "Here's the truth about Teaneck:",
    "lines": [
-    "NEW TO TEANECK?",
     "3 PARKS IN",
-    "~AND AROUND TOWN.",
-    "~1 IS 805+ ACRES."
+    "AND AROUND TOWN.",
+    "~1 IS 805+",
+    "~ACRES."
    ],
    "sub": "Trails, river views and outdoor art. Swipe for all 3, plus a walking tip.",
    "source": "teanecknj.gov, Overpeck County Park (2026)"
@@ -72,7 +72,7 @@
     "On the Hackensack River",
     "Natural area"
    ],
-   "body": "A riverside natural area on the Hackensack River, where Riverview Ave meets River Rd.",
+   "body": "A natural area on the Hackensack River, where Riverview Ave meets River Rd.",
    "scene": "park",
    "variant": 2,
    "source": "teanecknj.gov, Clarence W. Brett Park"
