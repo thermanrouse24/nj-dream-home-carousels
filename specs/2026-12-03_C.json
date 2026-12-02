@@ -16,7 +16,7 @@
  "music": {
   "ig_audio": "Boston - Stella Lefty",
   "ig_audio_source": "https://silascritiques.substack.com/p/week-of-december-5th-billboard-update (Billboard Hot 100 dated Dec 5 2026)",
-  "ig_audio_backup": "Dracula - Tame Impala & JENNIE",
+  "ig_audio_backup": "Hate That I Made You Love Me - Ariana Grande",
   "tiktok": "auto"
  },
  "source": "HUD Mortgagee Letter 2026-11 (Handbook 4000.1); HUD FHA training; FTC; CFPB",
@@ -27,17 +27,17 @@
    "lines": [
     "YOU NEED",
     "PERFECT CREDIT.",
-    "~4 CREDIT MYTHS",
-    "~TO DROP NOW"
+    "~HERE'S WHAT FHA",
+    "~ACTUALLY ALLOWS"
    ],
-   "sub": "FHA's minimum score for 3.5% down is 580. Swipe for the other 3.",
-   "source": "HUD ML 2026-11, Handbook 4000.1 II.A.2.b.i"
+   "sub": "Plus 3 more credit myths to drop before you rule yourself out.",
+   "source": "HUD ML 2026-11; HUD Handbook 4000.1"
   },
   {
    "type": "text",
    "title": "1. \"You need perfect credit\"",
    "body": "FHA allows [[3.5% down with a 580 score]]. With a score from 500 to 579, you need at least 10% down. Ask a lender where you stand.",
-   "source": "HUD ML 2026-11, Handbook 4000.1 II.A.2.b.i"
+   "source": "HUD ML 2026-11; HUD 203(b) program (FDIC guide)"
   },
   {
    "type": "text",
@@ -49,7 +49,7 @@
    "type": "text",
    "title": "3. \"One free report a year\"",
    "body": "You can get [[free weekly credit reports]] from Equifax, Experian and TransUnion at AnnualCreditReport.com. Check all 3 for mistakes before you apply.",
-   "source": "FTC Consumer Alert, Oct 2023"
+   "source": "FTC Consumer Alert, 2024"
   },
   {
    "type": "text",
@@ -58,12 +58,13 @@
    "source": "CFPB, Ask CFPB"
   }
  ],
- "caption": "The biggest lie you've been told about buying a home: you need perfect credit.\n\n4 credit myths, and what's actually true:\n1. Perfect credit: FHA allows 3.5% down with a 580 score.\n2. No credit score: FHA lenders can look at your rent and utility payments.\n3. One free report a year: you can check all 3 bureaus for free every week.\n4. Closing old cards: it can raise your utilization and lower your score.\n\nTalk to a licensed lender for your numbers.\n\nClick the link in my bio.\n\n#NJRealEstate #FirstTimeHomeBuyer #NewJerseyHomes #CreditScore #FHALoan\n\nTherm The Realtor | eXp Realty",
+ "caption": "The biggest lie you've been told about buying a home: you need perfect credit.\n\nFHA allows 3.5% down with a 580 score. Swipe for 3 more credit myths and what's actually true.\n\nTalk to a licensed lender for your numbers.\n\nClick the link in my bio.\n\n#NJRealEstate #FirstTimeHomeBuyer #NewJerseyHomes #CreditScore #FHALoan\n\nTherm The Realtor | eXp Realty",
  "threads_caption": "The biggest lie you've been told about buying a home: you need perfect credit.\n\nFHA allows 3.5% down with a 580 score, and you can check all 3 credit reports for free every week.\n\nTalk to a licensed lender for your numbers.\n\nClick the link in my bio.\n\nTherm The Realtor | eXp Realty",
  "sources": [
   "https://www.hud.gov/sites/default/files/hudclips/documents/2026-11hsgml.pdf",
   "https://www.hud.gov/sites/documents/fy16_sfhb_mod4_under.pdf",
   "https://consumer.ftc.gov/node/298472",
-  "https://consumerfinance.gov/ask-cfpb/will-closing-credit-cards-i-already-have-increase-my-credit-score-en-1231"
+  "https://consumerfinance.gov/ask-cfpb/will-closing-credit-cards-i-already-have-increase-my-credit-score-en-1231",
+  "https://www.fdic.gov/resources/bankers/affordable-mortgage-lending-center/guide/part-1-docs/203b-mortgage-insurance-program.pdf"
  ]
 }

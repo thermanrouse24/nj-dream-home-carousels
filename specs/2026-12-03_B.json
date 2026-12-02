@@ -12,7 +12,7 @@
  "music": {
   "ig_audio": "I Just Might - Bruno Mars",
   "ig_audio_source": "https://www.officialcharts.com/charts/billboard-hot-100-chart/ (Billboard Hot 100, chart of 25 Nov - 1 Dec 2026)",
-  "ig_audio_backup": "Stupid Song - Olivia Rodrigo",
+  "ig_audio_backup": "Santa Tell Me - Ariana Grande",
   "tiktok": "auto"
  },
  "source": "teanecknj.gov; bergencountynj.gov; teaneckcreek.org (read Dec 2 2026)",
@@ -22,11 +22,11 @@
    "eyebrow": "Here's the truth about Teaneck:",
    "lines": [
     "NEW TO TEANECK?",
-    "3 PARKS.",
-    "~1 IS OVER",
-    "~800 ACRES."
+    "3 PARKS IN",
+    "~AND AROUND TOWN.",
+    "~1 IS 805+ ACRES."
    ],
-   "sub": "One has 5 miles of trails and a kayak launch. Swipe for all 3, plus a walking tip.",
+   "sub": "Trails, river views and outdoor art. Swipe for all 3, plus a walking tip.",
    "source": "teanecknj.gov, Overpeck County Park (2026)"
   },
   {
@@ -72,7 +72,7 @@
     "On the Hackensack River",
     "Natural area"
    ],
-   "body": "Eleven acres of natural area along the Hackensack River, where Riverview Ave meets River Rd.",
+   "body": "A riverside natural area on the Hackensack River, where Riverview Ave meets River Rd.",
    "scene": "park",
    "variant": 2,
    "source": "teanecknj.gov, Clarence W. Brett Park"
@@ -80,7 +80,7 @@
   {
    "type": "route",
    "eyebrow": "Before you tour",
-   "title": "Your Teaneck park route",
+   "title": "Your Teaneck area park route",
    "stops": [
     {
      "name": "Overpeck County Park",
@@ -92,15 +92,15 @@
     },
     {
      "name": "Brett Park",
-     "where": "Riverview Ave & River Rd"
+     "where": "Riverview Ave and River Rd"
     }
    ],
    "tip": "Touring homes on a weekend? Walk a trail nearby and see how the area feels on foot.",
    "source": "teanecknj.gov; bergencountynj.gov; teaneckcreek.org"
   }
  ],
- "caption": "Three Teaneck parks to try. One is over 800 acres with a kayak launch. Which would you walk first?\n\nClick the link in my bio.\n\n#NJRealEstate #FirstTimeHomeBuyer #NewJerseyHomes #TeaneckNJ #BergenCountyNJ\n\nTherm The Realtor | eXp Realty",
- "threads_caption": "Three Teaneck parks to try. One is over 800 acres with a kayak launch. Which would you walk first?\n\nClick the link in my bio.\n\nTherm The Realtor | eXp Realty",
+ "caption": "Three parks in and around Teaneck to try. One is over 800 acres with a kayak launch. Which would you walk first?\n\nClick the link in my bio.\n\n#NJRealEstate #FirstTimeHomeBuyer #NewJerseyHomes #TeaneckNJ #BergenCountyNJ\n\nTherm The Realtor | eXp Realty",
+ "threads_caption": "Three parks in and around Teaneck to try. One is over 800 acres with a kayak launch. Which would you walk first?\n\nClick the link in my bio.\n\nTherm The Realtor | eXp Realty",
  "sources": [
   "https://teanecknj.gov/parks-and-recreation/parks-and-amenities/overpeck-county-park",
   "https://bergencountynj.gov/?p=4889",
