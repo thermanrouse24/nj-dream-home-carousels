@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-03_B_local",
+ "tag": "LOCAL *SPOTS*",
+ "hook": 2,
+ "lesson": "",
+ "story_plan": {
+  "type": "single",
+  "frames": [
+   1
+  ]
+ },
+ "music": {
+  "ig_audio": "I Just Might - Bruno Mars",
+  "ig_audio_source": "https://www.officialcharts.com/charts/billboard-hot-100-chart/ (Billboard Hot 100, chart of 25 Nov - 1 Dec 2026)",
+  "ig_audio_backup": "Stupid Song - Olivia Rodrigo",
+  "tiktok": "auto"
+ },
+ "source": "teanecknj.gov; bergencountynj.gov; teaneckcreek.org (read Dec 2 2026)",
+ "slides": [
+  {
+   "type": "cover",
+   "eyebrow": "Here's the truth about Teaneck:",
+   "lines": [
+    "NEW TO TEANECK?",
+    "3 PARKS.",
+    "~1 IS OVER",
+    "~800 ACRES."
+   ],
+   "sub": "One has 5 miles of trails and a kayak launch. Swipe for all 3, plus a walking tip.",
+   "source": "teanecknj.gov, Overpeck County Park (2026)"
+  },
+  {
+   "type": "place",
+   "num": "1",
+   "kind": "Park",
+   "title": "Overpeck County Park",
+   "meta": "Fort Lee Rd, Leonia",
+   "chips": [
+    "805+ acres",
+    "5 miles of trails",
+    "Canoe/kayak launch"
+   ],
+   "body": "A Bergen County park around Overpeck Creek, with trails, playgrounds, picnic areas and an amphitheater.",
+   "scene": "park",
+   "variant": 0,
+   "source": "teanecknj.gov; bergencountynj.gov, Overpeck County Park"
+  },
+  {
+   "type": "place",
+   "num": "2",
+   "kind": "Nature preserve",
+   "title": "Teaneck Creek Conservancy",
+   "meta": "Fycke Ln and Puffin Way",
+   "chips": [
+    "46 acres",
+    "1.3+ miles of trails",
+    "Eco-art on the trails"
+   ],
+   "body": "A natural area east of Teaneck Road with groomed walking trails and outdoor art.",
+   "scene": "park",
+   "variant": 1,
+   "source": "teanecknj.gov; teaneckcreek.org"
+  },
+  {
+   "type": "place",
+   "num": "3",
+   "kind": "Riverfront park",
+   "title": "Brett Park at New Bridge Landing",
+   "meta": "Riverview Ave and River Rd",
+   "chips": [
+    "11 acres",
+    "On the Hackensack River",
+    "Natural area"
+   ],
+   "body": "Eleven acres of natural area along the Hackensack River, where Riverview Ave meets River Rd.",
+   "scene": "park",
+   "variant": 2,
+   "source": "teanecknj.gov, Clarence W. Brett Park"
+  },
+  {
+   "type": "route",
+   "eyebrow": "Before you tour",
+   "title": "Your Teaneck park route",
+   "stops": [
+    {
+     "name": "Overpeck County Park",
+     "where": "Fort Lee Rd, Leonia"
+    },
+    {
+     "name": "Teaneck Creek Conservancy",
+     "where": "Fycke Ln"
+    },
+    {
+     "name": "Brett Park",
+     "where": "Riverview Ave & River Rd"
+    }
+   ],
+   "tip": "Touring homes on a weekend? Walk a trail nearby and see how the area feels on foot.",
+   "source": "teanecknj.gov; bergencountynj.gov; teaneckcreek.org"
+  }
+ ],
+ "caption": "Three Teaneck parks to try. One is over 800 acres with a kayak launch. Which would you walk first?\n\nClick the link in my bio.\n\n#NJRealEstate #FirstTimeHomeBuyer #NewJerseyHomes #TeaneckNJ #BergenCountyNJ\n\nTherm The Realtor | eXp Realty",
+ "threads_caption": "Three Teaneck parks to try. One is over 800 acres with a kayak launch. Which would you walk first?\n\nClick the link in my bio.\n\nTherm The Realtor | eXp Realty",
+ "sources": [
+  "https://teanecknj.gov/parks-and-recreation/parks-and-amenities/overpeck-county-park",
+  "https://bergencountynj.gov/?p=4889",
+  "https://teanecknj.gov/parks-and-recreation/parks-and-amenities/teaneck-creek-conservancy",
+  "https://www.teaneckcreek.org",
+  "https://teanecknj.gov/parks-and-recreation/parks-and-amenities/clarence-w-brett-park-at-historic-new-bridge-landing"
+ ]
+}
