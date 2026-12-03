@@ -1,0 +1,116 @@
+{
+ "id": "2026-12-04_B_local",
+ "tag": "LOCAL *SPOTS*",
+ "hook": 28,
+ "lesson": "",
+ "story_plan": {
+  "type": "multi",
+  "frames": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "music": {
+  "ig_audio": "Underneath The Tree - Kelly Clarkson",
+  "ig_audio_source": "https://ca.billboard.com/charts/hot-100/2026-12-05 (Billboard Hot 100 dated Dec 5 2026)",
+  "ig_audio_backup": "Housewife - Tate McRae",
+  "tiktok": "auto"
+ },
+ "source": "toasttab.com; pizzaporta.com; thegalleypizzaandeatery.toast.site; njtransit.com (read Dec 3 2026)",
+ "slides": [
+  {
+   "type": "cover",
+   "eyebrow": "Stop scrolling if you care about pizza:",
+   "lines": [
+    "3 PIZZA STOPS",
+    "IN ASBURY PARK.",
+    "~1 BAKES",
+    "~DETROIT-STYLE."
+   ],
+   "sub": "Swipe for all 3, plus a tip if you come by train.",
+   "source": "toasttab.com; thegalleypizzaandeatery.toast.site (2026)"
+  },
+  {
+   "type": "place",
+   "num": "1",
+   "kind": "Pizza",
+   "title": "Porta",
+   "meta": "911 Kingsley St",
+   "chips": [
+    "Open daily at noon",
+    "San Marzano tomatoes",
+    "Vegan options"
+   ],
+   "body": "Italian-style pies like Margherita, Marinara and Carbonara, with vegan and veggie options too.",
+   "scene": "pizza",
+   "variant": 0,
+   "source": "toasttab.com; pizzaporta.com"
+  },
+  {
+   "type": "place",
+   "num": "2",
+   "kind": "Pizza",
+   "title": "Talula's",
+   "meta": "550 Cookman Ave",
+   "chips": [
+    "Sourdough crust",
+    "12-inch pies",
+    "Vegan pies"
+   ],
+   "body": "A downtown spot on Cookman Ave. Its Vegan Margie has 4-hour tomato sauce, vegan mozzarella and basil.",
+   "scene": "pizza",
+   "variant": 1,
+   "source": "toasttab.com, Talula's; asburyparkchamber.com"
+  },
+  {
+   "type": "place",
+   "num": "3",
+   "kind": "Pizza",
+   "title": "The Galley Pizza & Eatery",
+   "meta": "1313 Memorial Dr",
+   "chips": [
+    "Detroit-style pies",
+    "Grandma pies",
+    "Burgers too"
+   ],
+   "body": "Detroit-style pies with cheese to the edges and a crispy crust, plus burgers and sandwiches.",
+   "scene": "pizza",
+   "variant": 2,
+   "source": "thegalleypizzaandeatery.toast.site"
+  },
+  {
+   "type": "route",
+   "eyebrow": "Before you tour",
+   "title": "Your Asbury Park pizza route",
+   "stops": [
+    {
+     "name": "Porta",
+     "where": "Kingsley St"
+    },
+    {
+     "name": "Talula's",
+     "where": "Cookman Ave"
+    },
+    {
+     "name": "The Galley",
+     "where": "Memorial Dr"
+    }
+   ],
+   "tip": "Coming by train? Asbury Park station is on Cookman Ave, 1 block west of Main St.",
+   "source": "njtransit.com, Asbury Park Station; toasttab.com"
+  }
+ ],
+ "caption": "Three pizza stops in Asbury Park, from Margherita to Detroit-style. Which one are you trying first?\n\nClick the link in my bio.\n\n#NJRealEstate #FirstTimeHomeBuyer #NewJerseyHomes #AsburyParkNJ #MonmouthCountyNJ\n\nTherm The Realtor | eXp Realty",
+ "threads_caption": "Three pizza stops in Asbury Park, from Margherita to Detroit-style. Which one are you trying first?\n\nClick the link in my bio.\n\nTherm The Realtor | eXp Realty",
+ "sources": [
+  "https://www.toasttab.com/local/order/porta-asbury-park",
+  "https://pizzaporta.com/asbury-park",
+  "https://www.toasttab.com/talulas-550-cookman-ave-store-108",
+  "https://order.toasttab.com/online/talulas-550-cookman-ave-store-108",
+  "https://asburyparkchamber.com/listing/talulas/",
+  "https://thegalleypizzaandeatery.toast.site/",
+  "https://njtransit.com/station/asbury-park-station"
+ ]
+}
