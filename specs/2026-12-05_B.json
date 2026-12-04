@@ -21,11 +21,11 @@
    "type": "cover",
    "eyebrow": "This will change how you see",
    "lines": [
-    "JERSEY CITY",
-    "~THIS WEEKEND:",
-    "~3 PLANS"
+    "YOUR JERSEY CITY",
+    "~WEEKEND: 3 PLANS,",
+    "~1 IS SATURDAY ONLY"
    ],
-   "sub": "Dec. 5 and 6. One is a free art show. Swipe for all 3, plus a PATH tip.",
+   "sub": "Dec. 5 and 6. One is a free art show, every piece $500 or less.",
    "source": "Riverview Farmers Market; Art House Productions; Hoboken Girl (Dec 2026)"
   },
   {
@@ -39,7 +39,7 @@
     "11 AM to 6 PM",
     "Plaza + rooftop"
    ],
-   "body": "Local makers on the plaza by the Grove Street PATH, plus a rooftop room at The Ashford. Both days.",
+   "body": "Local makers on the plaza by the Grove Street PATH, plus The Ashford Rooftop. Both days.",
    "scene": "market",
    "variant": 0,
    "source": "Historic Downtown SID via Hoboken Girl, JC Families (Dec 2026)"
@@ -74,7 +74,7 @@
    "body": "A group show of local artists, every piece $500 or less. Free to walk in.",
    "scene": "museum",
    "variant": 2,
-   "source": "Art House Productions; New Jersey Stage (Dec 2026)"
+   "source": "Art House Productions; ArtRabbit; New Jersey Stage (Dec 2026)"
   },
   {
    "type": "route",
@@ -95,11 +95,11 @@
     }
    ],
    "tip": "Touring downtown? Grove Street PATH runs to WTC and 33rd St, weekends too.",
-   "source": "PATH (panynj.gov); FOX 5 NY, May 2026"
+   "source": "FOX 5 NY, May 2026 (PATH 7-day service)"
   }
  ],
- "caption": "Living in Jersey City? Three easy plans this weekend: two holiday markets and a free art show. The Heights market is Saturday only. Which one are you hitting first?\n\nClick the link in my bio.\n\n#NJRealEstate #FirstTimeHomeBuyer #NewJerseyHomes #JerseyCityNJ #HudsonCountyNJ\n\nTherm The Realtor | eXp Realty",
- "threads_caption": "Living in Jersey City? Three easy plans this weekend: two holiday markets and a free art show. The Heights market is Saturday only. Which one are you hitting first?\n\nClick the link in my bio.\n\nTherm The Realtor | eXp Realty",
+ "caption": "Living in Jersey City? Here are 3 plans this weekend.\nTwo holiday markets and a free art show.\nThe Heights market is Saturday only.\nWhich one are you hitting first?\n\nClick the link in my bio.\n\n#NJRealEstate #FirstTimeHomeBuyer #NewJerseyHomes #JerseyCityNJ #HudsonCountyNJ\n\nTherm The Realtor | eXp Realty",
+ "threads_caption": "Living in Jersey City? Here are 3 plans this weekend.\nTwo holiday markets and a free art show.\nThe Heights market is Saturday only.\nWhich one are you hitting first?\n\nClick the link in my bio.\n\nTherm The Realtor | eXp Realty",
  "sources": [
   "https://riverviewfarmersmarket.org/vendor-applications-are-open-for-the-2026-heights-holiday-market/",
   "https://allevents.in/jersey-city/2026-heights-holiday-market/200030149024906",
@@ -107,6 +107,7 @@
   "https://jcfamilies.com/events-happening-this-week-weekend-in-jersey-city/",
   "https://www.hobokengirl.com/santa-hoboken-jersey-city-2026/",
   "https://www.arthouseproductions.org/products/art-house-gallery-december-2026",
+  "https://www.artrabbit.com/events/the-9th-annual-affordable-art-show",
   "https://www.newjerseystage.com/articles3/2026/12/01/events-this-week-in-new-jersey-from-december-1-7-2026/",
   "https://www.fox5ny.com/news/path-restores-all-train-lines-7-day-service-1st-time-since-2001"
  ]
