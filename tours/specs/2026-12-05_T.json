@@ -15,14 +15,14 @@
  "ig_song_wants": [
   "Dracula - Tame Impala & JENNIE",
   "Stupid Song - Olivia Rodrigo",
-  "I Just Might - Bruno Mars",
   "Housewife - Tate McRae",
-  "Hate That I Made You Love Me - Ariana Grande"
+  "Flower In A Hurricane - Justice, Tame Impala, SZA & King Gizzard",
+  "Patient Zero - Taylor Swift"
  ],
- "song_chart": "Billboard Hot 100 dated Dec 5 2026 (same chart week as the Dec 4 spec; checker re-confirms)",
+ "song_chart": "https://ca.billboard.com/charts/hot-100/2026-12-05 (Billboard Hot 100 dated Dec 5 2026; Dracula #8, Stupid Song #10, Housewife #12)",
  "status": "rendered",
  "force_cover_block": true,
- "cover_note": "Probe Dec 2 2026: edit's cover reads NEW CONSTRUCTION / $34,997 / EDISON TWP, NJ / 45 MINUTES TO NYC / 5 BEDROOMS | ? BATHROOMS (bath count unreadable, left off). $34,997 = 3.5% of about $999,900 (Researcher to confirm address and list price).",
+ "cover_note": "Probe Dec 2 2026: edit's cover reads NEW CONSTRUCTION / $34,997 / EDISON TWP, NJ / 45 MINUTES TO NYC / 5 BEDROOMS | ? BATHROOMS (bath count unreadable, left off). $34,997 = 3.5% of about $999,900 (Researcher to confirm address and list price). Preview checked Dec 4 2026: town big, county small, facts line, price with gold label, NJ DREAM HOME; no old cover text; end frame is Therm's card; no other name or number. No text fixes. Edit has no audio of its own (has_music false), so it needs an IG song before it can post.",
  "caption_option": 2,
  "caption": "🏠 STILL PAYING YOUR LANDLORD'S MORTGAGE?\n\nTHEN I ONLY HAVE ONE QUESTION 🙋🏾‍♂️\n\nWHY NOT YOUR OWN ⁉️\n\n👀🚨 THIS ONE IS A MUST SEE 🔥🔥\n\nWhat I do for my clients:\n✔️ Build a game plan before the first showing 📋\n✔️ Catch the costly mistakes early\n✔️ Make buying feel easy, not overwhelming 😌\n\nIt's not just a house. It's your next move.\n\n_____\n\n🔥 READY? HERE'S HOW IT WORKS (3 STEPS):\n\n✅ Step 1: Tap the LINK IN MY BIO and complete the FREE form\n⏱️ Takes 30 seconds, zero commitment\n\n✅ Step 2: I'll contact you within 24 hours 📲\nWe'll book your one-on-one buyer consultation\n\n✅ Step 3: We line you up with the RIGHT home and I fight for your best deal 💪🏾💸\n\nCLICK THE LINK IN MY BIO ✅ CLICK THE LINK IN MY BIO ✅\n\n#NJRealEstate #NJRealtor #NewJerseyHomes #HomeTour\n\nTherm The Realtor | eXp Realty",
  "tiktok_caption": "🏠 STILL PAYING YOUR LANDLORD'S MORTGAGE?\n\nTHEN I ONLY HAVE ONE QUESTION 🙋🏾‍♂️\n\nWHY NOT YOUR OWN ⁉️\n\n👀🚨 THIS ONE IS A MUST SEE 🔥🔥\n\nWhat I do for my clients:\n✔️ Build a game plan before the first showing 📋\n✔️ Catch the costly mistakes early\n✔️ Make buying feel easy, not overwhelming 😌\n\nIt's not just a house. It's your next move.\n\n_____\n\n🔥 READY? HERE'S HOW IT WORKS (3 STEPS):\n\n✅ Step 1: DM me \"HOME\" and I'll send you the FREE form\n⏱️ Takes 30 seconds, zero commitment\n\n✅ Step 2: I'll contact you within 24 hours 📲\nWe'll book your one-on-one buyer consultation\n\n✅ Step 3: We line you up with the RIGHT home and I fight for your best deal 💪🏾💸\n\nDM me \"HOME\" to get started. ✅ DM ME \"HOME\" ✅\n\n#NJRealEstate #NJRealtor #NewJerseyHomes #HomeTour\n\nTherm The Realtor | eXp Realty",
@@ -45,5 +45,11 @@
    "ig": [],
    "tiktok": []
   }
- }
+ },
+ "ig_audio_id": "",
+ "ig_audio": "",
+ "ig_audio_backup": "",
+ "phone_checked": true,
+ "listing_status": "NOT FOUND by Researcher Dec 4 2026. House number 22 visible on the front. $34,997 = 3.5% of $999,900 (rounded). Brown Harris Stevens shows an 'Edison Twp $999,900 single family' result (page would not load). Closest match 225 Penn Ave (BHHS Fox & Roach, $945,500) does not match the price. Brokerage unknown.",
+ "listing_source": "https://www.bhsusa.com/for-sale/new-jersey/middlesex-county/edison-twp/north-edison/edison-twp-nj-08820/3894531-1120564 (lead only)"
 }

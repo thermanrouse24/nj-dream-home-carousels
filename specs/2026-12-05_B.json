@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-05_B_local",
+ "tag": "LOCAL *SPOTS*",
+ "hook": 3,
+ "lesson": "",
+ "story_plan": {
+  "type": "single",
+  "frames": [
+   1
+  ]
+ },
+ "music": {
+  "ig_audio": "Santa Tell Me - Ariana Grande",
+  "ig_audio_source": "https://ca.billboard.com/charts/hot-100/2026-12-05 (Billboard Hot 100 dated Dec 5 2026)",
+  "ig_audio_backup": "Rockin' Around The Christmas Tree - Brenda Lee",
+  "tiktok": "auto"
+ },
+ "source": "Riverview Farmers Market; Art House Productions; Hoboken Girl (read Dec 4 2026)",
+ "slides": [
+  {
+   "type": "cover",
+   "eyebrow": "This will change how you see",
+   "lines": [
+    "JERSEY CITY",
+    "~THIS WEEKEND:",
+    "~3 PLANS"
+   ],
+   "sub": "Dec. 5 and 6. One is a free art show. Swipe for all 3, plus a PATH tip.",
+   "source": "Riverview Farmers Market; Art House Productions; Hoboken Girl (Dec 2026)"
+  },
+  {
+   "type": "place",
+   "num": "1",
+   "kind": "Holiday market",
+   "title": "HDSID Happy Holiday Market",
+   "meta": "Grove Street PATH Plaza, 116 Newark Ave",
+   "chips": [
+    "Sat. and Sun.",
+    "11 AM to 6 PM",
+    "Plaza + rooftop"
+   ],
+   "body": "Local makers on the plaza by the Grove Street PATH, plus a rooftop room at The Ashford. Both days.",
+   "scene": "market",
+   "variant": 0,
+   "source": "Historic Downtown SID via Hoboken Girl, JC Families (Dec 2026)"
+  },
+  {
+   "type": "place",
+   "num": "2",
+   "kind": "Holiday market",
+   "title": "Heights Holiday Market",
+   "meta": "Riverview-Fisk Park, 498 Palisade Ave",
+   "chips": [
+    "Saturday only",
+    "10 AM to 4 PM",
+    "In the Heights"
+   ],
+   "body": "One day only, in Riverview-Fisk Park on Palisade Ave in the Heights.",
+   "scene": "market",
+   "variant": 1,
+   "source": "Riverview Farmers Market (Dec 2026)"
+  },
+  {
+   "type": "place",
+   "num": "3",
+   "kind": "Art show",
+   "title": "9th Annual Affordable Art Show",
+   "meta": "Art House Gallery, 345 Marin Blvd",
+   "chips": [
+    "Free to get in",
+    "Sat. and Sun. 12 to 6 PM",
+    "Runs to Jan. 23"
+   ],
+   "body": "A group show of local artists, every piece $500 or less. Free to walk in.",
+   "scene": "museum",
+   "variant": 2,
+   "source": "Art House Productions; New Jersey Stage (Dec 2026)"
+  },
+  {
+   "type": "route",
+   "eyebrow": "Before you tour",
+   "title": "Your Jersey City weekend route",
+   "stops": [
+    {
+     "name": "Heights Market",
+     "where": "Palisade Ave"
+    },
+    {
+     "name": "Holiday Market",
+     "where": "Newark Ave"
+    },
+    {
+     "name": "Art House Gallery",
+     "where": "Marin Blvd"
+    }
+   ],
+   "tip": "Touring downtown? Grove Street PATH runs to WTC and 33rd St, weekends too.",
+   "source": "PATH (panynj.gov); FOX 5 NY, May 2026"
+  }
+ ],
+ "caption": "Living in Jersey City? Three easy plans this weekend: two holiday markets and a free art show. The Heights market is Saturday only. Which one are you hitting first?\n\nClick the link in my bio.\n\n#NJRealEstate #FirstTimeHomeBuyer #NewJerseyHomes #JerseyCityNJ #HudsonCountyNJ\n\nTherm The Realtor | eXp Realty",
+ "threads_caption": "Living in Jersey City? Three easy plans this weekend: two holiday markets and a free art show. The Heights market is Saturday only. Which one are you hitting first?\n\nClick the link in my bio.\n\nTherm The Realtor | eXp Realty",
+ "sources": [
+  "https://riverviewfarmersmarket.org/vendor-applications-are-open-for-the-2026-heights-holiday-market/",
+  "https://allevents.in/jersey-city/2026-heights-holiday-market/200030149024906",
+  "https://www.hobokengirl.com/holiday-markets-pop-ups-hoboken-jersey-city-nj-2026/",
+  "https://jcfamilies.com/events-happening-this-week-weekend-in-jersey-city/",
+  "https://www.hobokengirl.com/santa-hoboken-jersey-city-2026/",
+  "https://www.arthouseproductions.org/products/art-house-gallery-december-2026",
+  "https://www.newjerseystage.com/articles3/2026/12/01/events-this-week-in-new-jersey-from-december-1-7-2026/",
+  "https://www.fox5ny.com/news/path-restores-all-train-lines-7-day-service-1st-time-since-2001"
+ ]
+}
