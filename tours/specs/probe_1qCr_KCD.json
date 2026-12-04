@@ -2,5 +2,7 @@
  "id": "probe_1qCr_KCD",
  "drive_file_id": "1qCr_KCDgshHp7mnu7PxRJViJuJjuz9gJ",
  "drive_title": "CAB5CFCD-FC36-45F6-B9F8-943A4716050A.mp4",
- "status": "probe"
+ "status": "probed",
+ "frames": "tours/probes/probe_1qCr_KCD_frames.jpg",
+ "source_duration_s": 37.1
 }
