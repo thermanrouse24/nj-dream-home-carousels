@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-06_B_local",
+ "tag": "LOCAL *SPOTS*",
+ "hook": 5,
+ "lesson": "",
+ "story_plan": {
+  "type": "multi",
+  "frames": [
+   1,
+   2,
+   4,
+   5
+  ]
+ },
+ "music": {
+  "ig_audio": "Last Christmas - Wham!",
+  "ig_audio_source": "https://ca.billboard.com/charts/hot-100/2026-12-05 (Billboard Hot 100 dated Dec 5 2026, #3)",
+  "ig_audio_backup": "Jingle Bell Rock - Bobby Helms",
+  "tiktok": "auto"
+ },
+ "source": "Boozy Burbs; The Digest; The Bergen County Girl; Maxine's Bakeshop; NJ Transit (read Dec 5 2026)",
+ "slides": [
+  {
+   "type": "cover",
+   "eyebrow": "Here's what actually happens when you",
+   "lines": [
+    "STEP OFF THE",
+    "TRAIN IN WESTWOOD:",
+    "~3 BAKERY STOPS,",
+    "~ONE STREET"
+   ],
+   "sub": "All 3 are on Westwood Ave. One's right on the corner by the train station.",
+   "source": "Boozy Burbs; The Digest; Maxine's Bakeshop; NJ Transit (Dec 2026)"
+  },
+  {
+   "type": "place",
+   "num": "1",
+   "kind": "French bakery",
+   "title": "Le French Dad Boulangerie",
+   "meta": "45 Westwood Ave",
+   "chips": [
+    "Croissants",
+    "Artisan breads",
+    "Doughnuts"
+   ],
+   "body": "This used to be Branche Boulangerie. Same bakery, new name. Go for the croissants, breads and doughnuts.",
+   "scene": "bakery",
+   "variant": 0,
+   "source": "Boozy Burbs (Mar 2026)"
+  },
+  {
+   "type": "place",
+   "num": "2",
+   "kind": "Bake shop",
+   "title": "Maxine's Bakeshop",
+   "meta": "277 Westwood Ave",
+   "chips": [
+    "Open Tue to Sun",
+    "Made fresh daily",
+    "Croissants"
+   ],
+   "body": "A French-American bake shop run by two pastry chefs. Try the croissants, tarts and cakes.",
+   "scene": "bakery",
+   "variant": 1,
+   "source": "maxinesbakeshop.com (read Dec 2026); Boozy Burbs"
+  },
+  {
+   "type": "place",
+   "num": "3",
+   "kind": "Cafe and bake house",
+   "title": "Rosangelly's",
+   "meta": "1 Westwood Ave (at Broadway)",
+   "chips": [
+    "Bread baked daily",
+    "Closed Mondays",
+    "Dinner Thu to Sat"
+   ],
+   "body": "Bread is baked here every day. Come for brunch, or for tapas and new American food with a Latin touch.",
+   "scene": "brunch",
+   "variant": 2,
+   "source": "The Digest (May 2026); Bergen County Girl (Jul 2026)"
+  },
+  {
+   "type": "route",
+   "eyebrow": "Before you tour",
+   "title": "Your Westwood Ave bakery walk",
+   "stops": [
+    {
+     "name": "Rosangelly's",
+     "where": "Westwood Ave at Broadway"
+    },
+    {
+     "name": "Le French Dad",
+     "where": "Westwood Ave"
+    },
+    {
+     "name": "Maxine's",
+     "where": "Westwood Ave"
+    }
+   ],
+   "tip": "Touring near downtown? Start at the Westwood station on Broadway and walk Westwood Ave.",
+   "source": "NJ Transit (njtransit.com)"
+  }
+ ],
+ "caption": "Moving to Westwood? Start on Westwood Ave.\n3 bakery stops on one street, and one's right by the train.\nWhich one are you trying first?\n\nClick the link in my bio.\n\n#NJRealEstate #FirstTimeHomeBuyer #NewJerseyHomes #WestwoodNJ #BergenCountyNJ\n\nTherm The Realtor | eXp Realty",
+ "threads_caption": "Moving to Westwood? Start on Westwood Ave.\n3 bakery stops on one street, and one's right by the train.\nWhich one are you trying first?\n\nClick the link in my bio.\n\nTherm The Realtor | eXp Realty",
+ "sources": [
+  "https://www.boozyburbs.com/2026/03/01/westwood-bakery-rebrands-as-le-french-dad-boulangerie/",
+  "https://www.maxinesbakeshop.com/",
+  "https://www.maxinesbakeshop.com/store",
+  "https://www.boozyburbs.com/2025/03/11/opening-alert-maxines-bakeshop-westwood-nj/",
+  "https://thedigestonline.com/dining/rosangellys-cafe-westwood-nj-bergen-county/",
+  "https://thelocalgirl.com/bergen/rosangellys-dinner-menu-westwood-nj/",
+  "https://www.boozyburbs.com/2026/01/05/opening-alert-rosangellys-westwood-nj/",
+  "https://www.njtransit.com/station/westwood-station"
+ ]
+}
