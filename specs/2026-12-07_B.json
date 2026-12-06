@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-07_B_local",
+ "tag": "LOCAL *SPOTS*",
+ "hook": 1,
+ "lesson": "",
+ "story_plan": {
+  "type": "single",
+  "frames": [
+   1
+  ]
+ },
+ "music": {
+  "ig_audio": "Rockin' Around The Christmas Tree - Brenda Lee",
+  "ig_audio_source": "https://www.officialcharts.com/charts/billboard-hot-100-chart/ (Billboard Hot 100 dated Dec 5 2026, #5)",
+  "ig_audio_backup": "It's The Most Wonderful Time Of The Year - Andy Williams",
+  "tiktok": "auto"
+ },
+ "source": "Zimmerli Art Museum; Rutgers Geology Museum; New Brunswick Free Public Library (read Dec 6 2026)",
+ "slides": [
+  {
+   "type": "cover",
+   "eyebrow": "Living in New Brunswick?",
+   "lines": [
+    "NO ONE TALKS",
+    "ABOUT THIS:",
+    "~2 MUSEUMS",
+    "~IN TOWN",
+    "~ARE FREE"
+   ],
+   "sub": "Plus a library in a 1903 Carnegie building. All 3 are near downtown.",
+   "source": "zimmerli.rutgers.edu; geologymuseum.rutgers.edu; nbfpl.org (Dec 2026)"
+  },
+  {
+   "type": "place",
+   "num": "1",
+   "kind": "Art museum",
+   "title": "Zimmerli Art Museum",
+   "meta": "71 Hamilton St",
+   "chips": [
+    "Free admission",
+    "Closed Mon and Tue",
+    "Late on Thursdays"
+   ],
+   "body": "Rutgers' art museum is free for everyone. Thursdays it stays open until 8 PM. Closed Dec 25 to Jan 1.",
+   "scene": "museum",
+   "variant": 0,
+   "source": "zimmerli.rutgers.edu/visit/hours-admission (read Dec 2026)"
+  },
+  {
+   "type": "place",
+   "num": "2",
+   "kind": "Geology museum",
+   "title": "Rutgers Geology Museum",
+   "meta": "85 Somerset St (Geology Hall)",
+   "chips": [
+    "Free admission",
+    "Tue to Fri 10 to 4",
+    "Open since 1872"
+   ],
+   "body": "Go see Manny, a 12-foot-tall mastodon skeleton from the Ice Age. Closed for winter break Dec 19 to Jan 18.",
+   "scene": "museum",
+   "variant": 1,
+   "source": "geologymuseum.rutgers.edu; sites.rutgers.edu/manny-the-mastodon (read Dec 2026)"
+  },
+  {
+   "type": "place",
+   "num": "3",
+   "kind": "Library",
+   "title": "New Brunswick Free Public Library",
+   "meta": "60 Livingston Ave",
+   "chips": [
+    "Carnegie building",
+    "Built in 1903",
+    "Open 6 days"
+   ],
+   "body": "The library sits in a Carnegie building finished in 1903. Open until 9 PM Monday to Thursday.",
+   "scene": "library",
+   "variant": 2,
+   "source": "nbfpl.org/about (read Dec 2026)"
+  },
+  {
+   "type": "route",
+   "eyebrow": "Before you tour",
+   "title": "Your free afternoon",
+   "stops": [
+    {
+     "name": "Free Public Library",
+     "where": "Livingston Ave"
+    },
+    {
+     "name": "Zimmerli Art Museum",
+     "where": "Hamilton St"
+    },
+    {
+     "name": "Geology Museum",
+     "where": "Somerset St"
+    }
+   ],
+   "tip": "Wed to Fri, all 3 are open. Both museums close on Mondays.",
+   "source": "zimmerli.rutgers.edu; geologymuseum.rutgers.edu; nbfpl.org"
+  }
+ ],
+ "caption": "No one talks about this, but 2 museums in New Brunswick are free to visit.\nOne has a 12-foot-tall mastodon. The library is in a 1903 Carnegie building.\nWhich one would you visit first?\n\nClick the link in my bio.\n\n#NJRealEstate #FirstTimeHomeBuyer #NewJerseyHomes #NewBrunswickNJ #MiddlesexCountyNJ\n\nTherm The Realtor | eXp Realty",
+ "threads_caption": "No one talks about this, but 2 museums in New Brunswick are free to visit.\nOne has a 12-foot-tall mastodon. The library is in a 1903 Carnegie building.\nWhich one would you visit first?\n\nClick the link in my bio.\n\nTherm The Realtor | eXp Realty",
+ "sources": [
+  "https://zimmerli.rutgers.edu/visit/hours-admission",
+  "https://geologymuseum.rutgers.edu/visit-the-museum",
+  "https://geologymuseum.rutgers.edu/visit-the-museum/museum-hours",
+  "https://sites.rutgers.edu/manny-the-mastodon/rutgers-geology-museum/",
+  "https://www.nbfpl.org/about",
+  "https://nbfpl.org/about/hours-holidays"
+ ]
+}
