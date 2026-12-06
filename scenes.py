@@ -315,6 +315,8 @@ def museum_svg(v, w, h):
     and a wreath on the door (generic, not a real building)."""
     ground = h * 0.74
     bx, bw, by = w*0.2, w*0.6, h*0.3
+    # variant: 0 winter dusk, cream stone; 1 clear winter day, red brick; 2 night, grey stone
+    sky_top, sky_bot, facade = (("#1B2438", "#6B4F3A", "#E3D9BF"), ("#6FA3C8", "#CFE3EE", "#9C4A36"), ("#0F1626", "#2E3B55", "#B9B6AE"))[v % 3]
     win = ""
     for i, x in enumerate((0.08, 0.27, 0.6, 0.79)):
         for y in (0.12, 0.42):
@@ -326,12 +328,12 @@ def museum_svg(v, w, h):
     snow = "".join(f'<circle cx="{w*x}" cy="{h*y}" r="3" fill="#F5ECD7" opacity=".8"/>' for x, y in ((.06,.1),(.15,.3),(.3,.08),(.85,.12),(.93,.34),(.72,.06),(.5,.05),(.1,.55),(.9,.6)))
     trees = "".join(f'<polygon points="{w*x},{ground-h*r} {w*x-h*r*0.35},{ground} {w*x+h*r*0.35},{ground}" fill="#1E3A2A"/>' for x, r in ((.07,.32),(.14,.24),(.88,.3),(.95,.22)))
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">
-<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B2438"/><stop offset="1" stop-color="#6B4F3A"/></linearGradient></defs>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{sky_top}"/><stop offset="1" stop-color="{sky_bot}"/></linearGradient></defs>
 <rect width="{w}" height="{h}" fill="url(#sky)"/>
 {snow}
 <rect x="0" y="{ground}" width="{w}" height="{h-ground}" fill="#E8E4DA"/>
 {trees}
-<rect x="{bx}" y="{by}" width="{bw}" height="{ground-by}" fill="#E3D9BF"/>
+<rect x="{bx}" y="{by}" width="{bw}" height="{ground-by}" fill="{facade}"/>
 <polygon points="{bx-16},{by+4} {bx+bw/2},{by-h*0.12} {bx+bw+16},{by+4}" fill="#3A2A20"/>
 <polygon points="{bx+bw*0.36},{by+h*0.04} {bx+bw/2},{by-h*0.04} {bx+bw*0.64},{by+h*0.04}" fill="#F5ECD7"/>
 {win}
