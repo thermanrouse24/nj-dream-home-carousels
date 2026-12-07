@@ -13,8 +13,8 @@
  },
  "music": {
   "ig_audio": "All I Want For Christmas Is You - Mariah Carey",
-  "ig_audio_source": "Billboard Hot 100 dated Dec 5 2026 (checker to confirm on a current chart page)",
-  "ig_audio_backup": "It's The Most Wonderful Time Of The Year - Andy Williams",
+  "ig_audio_source": "https://ca.billboard.com/charts/hot-100/2026-12-05 (Billboard Hot 100 dated Dec 5 2026, #2)",
+  "ig_audio_backup": "Sleigh Ride - The Ronettes",
   "tiktok": "auto"
  },
  "source": "City of Summit; Summit Free Public Library; NJ Transit; Summit Community Programs (read Dec 7 2026)",
@@ -24,8 +24,8 @@
    "eyebrow": "Moving to Summit?",
    "lines": [
     "THIS IS THE PART",
-    "THEY NEVER SHOW",
-    "~YOU: 3 STOPS,",
+    "LISTINGS NEVER SHOW",
+    "~YOU: 3 STOPS IN",
     "~ONE DOWNTOWN"
    ],
    "sub": "The NYC train sits right between downtown and the town green.",
@@ -42,7 +42,7 @@
     "Direct to NYC",
     "In downtown Summit"
    ],
-   "body": "NJ Transit trains from here run direct to New York City. You'll find the station right between downtown and the Village Green.",
+   "body": "NJ Transit has direct trains from here to New York City. You'll find the station right between downtown and the Village Green.",
    "scene": "train",
    "variant": 0,
    "source": "cityofsummit.org, New Resident Information; njtransit.com, Getting to New York by Train (read Dec 2026)"
@@ -57,7 +57,7 @@
     "Sundays 1 to 5 PM",
     "Museum passes"
    ],
-   "body": "Open until 9 PM Monday to Thursday. Card holders 17 and up can reserve museum passes. Residents can borrow from a Library of Things.",
+   "body": "Open until 9 PM Monday to Thursday. Card holders over 17 can reserve museum passes. Residents can borrow from a Library of Things.",
    "scene": "library",
    "variant": 1,
    "source": "summitlibrary.org, Hours & Contact, Museum Passes, Library of Things (read Dec 2026)"

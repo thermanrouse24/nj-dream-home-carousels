@@ -11,9 +11,9 @@
   ]
  },
  "music": {
-  "ig_audio": "Man I Need - Olivia Dean",
-  "ig_audio_source": "Billboard Hot 100 dated Dec 5 2026 (checker to confirm on a current chart page)",
-  "ig_audio_backup": "I Just Might - Bruno Mars",
+  "ig_audio": "The Christmas Song (Merry Christmas To You) - Nat \"King\" Cole",
+  "ig_audio_source": "https://ca.billboard.com/charts/hot-100/2026-12-05 (Billboard Hot 100 dated Dec 5 2026, #20)",
+  "ig_audio_backup": "It's Beginning To Look A Lot Like Christmas - Michael Bublé",
   "tiktok": "auto"
  },
  "source": "CFPB; 12 CFR 1026.38; CFPB Your home loan toolkit (read Dec 7 2026)",
@@ -22,14 +22,14 @@
    "type": "cover",
    "scene": "savings",
    "variant": 1,
-   "eyebrow": "The uncomfortable truth about costs:",
+   "eyebrow": "6 years in, the uncomfortable truth:",
    "lines": [
-    "NOT ALL OF IT",
-    "WAITS FOR",
-    "~CLOSING",
+    "3 PAYMENTS CAN HIT",
+    "BEFORE YOU EVER",
+    "~REACH CLOSING",
     "~DAY"
    ],
-   "sub": "Your Closing Disclosure even shows what you paid early.",
+   "sub": "Plan for them so your cash isn't short early.",
    "source": "consumerfinance.gov, 12 CFR 1026.38(f) and (g) (read Dec 2026)"
   },
   {
@@ -57,12 +57,12 @@
    "type": "text",
    "eyebrow": "Plan for it",
    "title": "Keep cash ready early",
-   "body": "Set aside cash for these on top of your down payment, before closing day comes. Talk to a licensed lender for your numbers.",
+   "body": "Have this cash ready before closing day comes. What you pay early can lower what you bring at closing, but you need it in hand first. Talk to a licensed lender for your numbers.",
    "source": "CFPB Your home loan toolkit (read Dec 2026)"
   }
  ],
- "caption": "Not everything you pay to buy a home waits for closing day.\n\n1. Your earnest money deposit\n2. Some closing costs, like a credit report fee\n3. Your home inspection (ask when it's due)\n\nYour Closing Disclosure still lists what you paid early. Plan the cash ahead.\n\nTalk to a licensed lender for your numbers.\n\nClick the link in my bio.\n\n#NJRealEstate #FirstTimeHomeBuyer #NewJerseyHomes #ClosingCosts #HomeBuyingTips\n\nTherm The Realtor | eXp Realty",
- "threads_caption": "Not everything you pay to buy a home waits for closing day. Your earnest money and some closing costs, like a credit report fee, can go out before. Your home inspection might too, so ask when it's due. Plan the cash ahead.\n\nTalk to a licensed lender for your numbers.\n\nClick the link in my bio.\n\nTherm The Realtor | eXp Realty",
+ "caption": "6 years in, here's the uncomfortable truth: 3 payments can hit before you ever reach closing day.\n\n1. Your earnest money deposit\n2. Some closing costs, like a credit report fee\n3. Your home inspection (ask when it's due)\n\nYour Closing Disclosure still lists the closing costs you paid early. Plan the cash ahead.\n\nTalk to a licensed lender for your numbers.\n\nClick the link in my bio.\n\n#NJRealEstate #FirstTimeHomeBuyer #NewJerseyHomes #ClosingCosts #HomeBuyingTips\n\nTherm The Realtor | eXp Realty",
+ "threads_caption": "6 years in, here's the uncomfortable truth: 3 payments can hit before closing day. Your earnest money and some closing costs, like a credit report fee, can go out before. Your home inspection might too, so ask when it's due. Plan the cash ahead.\n\nTalk to a licensed lender for your numbers.\n\nClick the link in my bio.\n\nTherm The Realtor | eXp Realty",
  "sources": [
   "https://www.consumerfinance.gov/rules-policy/regulations/1026/38/",
   "https://files.consumerfinance.gov/f/documents/cfpb_your-home-loan-toolkit_print_2026-08.pdf",
