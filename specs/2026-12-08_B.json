@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-08_B_local",
+ "tag": "LOCAL *SPOTS*",
+ "hook": 6,
+ "lesson": "",
+ "story_plan": {
+  "type": "multi",
+  "frames": [
+   1,
+   3,
+   5
+  ]
+ },
+ "music": {
+  "ig_audio": "All I Want For Christmas Is You - Mariah Carey",
+  "ig_audio_source": "Billboard Hot 100 dated Dec 5 2026 (checker to confirm on a current chart page)",
+  "ig_audio_backup": "It's The Most Wonderful Time Of The Year - Andy Williams",
+  "tiktok": "auto"
+ },
+ "source": "City of Summit; Summit Free Public Library; NJ Transit; Summit Community Programs (read Dec 7 2026)",
+ "slides": [
+  {
+   "type": "cover",
+   "eyebrow": "Moving to Summit?",
+   "lines": [
+    "THIS IS THE PART",
+    "THEY NEVER SHOW",
+    "~YOU: 3 STOPS,",
+    "~ONE DOWNTOWN"
+   ],
+   "sub": "The NYC train sits right between downtown and the town green.",
+   "source": "cityofsummit.org, New Resident Information (read Dec 2026)"
+  },
+  {
+   "type": "place",
+   "num": "1",
+   "kind": "Train station",
+   "title": "Summit Station",
+   "meta": "40 Union Place",
+   "chips": [
+    "Morris & Essex Lines",
+    "Direct to NYC",
+    "In downtown Summit"
+   ],
+   "body": "NJ Transit trains from here run direct to New York City. You'll find the station right between downtown and the Village Green.",
+   "scene": "train",
+   "variant": 0,
+   "source": "cityofsummit.org, New Resident Information; njtransit.com, Getting to New York by Train (read Dec 2026)"
+  },
+  {
+   "type": "place",
+   "num": "2",
+   "kind": "Library",
+   "title": "Summit Free Public Library",
+   "meta": "75 Maple St",
+   "chips": [
+    "Sundays 1 to 5 PM",
+    "Museum passes"
+   ],
+   "body": "Open until 9 PM Monday to Thursday. Card holders 17 and up can reserve museum passes. Residents can borrow from a Library of Things.",
+   "scene": "library",
+   "variant": 1,
+   "source": "summitlibrary.org, Hours & Contact, Museum Passes, Library of Things (read Dec 2026)"
+  },
+  {
+   "type": "place",
+   "num": "3",
+   "kind": "Town green",
+   "title": "Village Green",
+   "meta": "356 Broad St",
+   "chips": [
+    "Summer concerts",
+    "Summer movies"
+   ],
+   "body": "Summit's town green hosts concerts and movies in the summer. The train station sits right between the green and downtown.",
+   "scene": "park",
+   "variant": 2,
+   "source": "cityofsummit.org, New Resident Info + Village Green lineup notice; summitcommunityprograms.com (read Dec 2026)"
+  },
+  {
+   "type": "route",
+   "eyebrow": "Before you tour",
+   "title": "Your walk through Summit",
+   "stops": [
+    {
+     "name": "Summit Station",
+     "where": "Union Place"
+    },
+    {
+     "name": "Village Green",
+     "where": "Broad St"
+    },
+    {
+     "name": "Free Public Library",
+     "where": "Maple St"
+    }
+   ],
+   "tip": "Touring here? Walk from the house to the station yourself before you make an offer.",
+   "source": "cityofsummit.org, New Resident Info + Community Asset Map; summitlibrary.org (read Dec 2026)"
+  }
+ ],
+ "caption": "What a listing won't show you: in Summit, the NYC train sits right between downtown and the town green.\nThe library's open Sundays too.\nWould you walk to the train every day?\n\nClick the link in my bio.\n\n#NJRealEstate #FirstTimeHomeBuyer #NewJerseyHomes #SummitNJ #UnionCountyNJ\n\nTherm The Realtor | eXp Realty",
+ "threads_caption": "What a listing won't show you: in Summit, the NYC train sits right between downtown and the town green.\nThe library's open Sundays too.\nWould you walk to the train every day?\n\nClick the link in my bio.\n\nTherm The Realtor | eXp Realty",
+ "sources": [
+  "https://cityofsummit.org/892/New-Resident-Information",
+  "https://www.njtransit.com/getting-new-york-train",
+  "https://www.summitlibrary.org/?p=299",
+  "https://www.summitlibrary.org/holiday-hours/",
+  "https://www.summitlibrary.org/?p=101",
+  "https://www.summitlibrary.org/library-of-things/",
+  "https://cityofsummit.org/CivicSend/ViewMessage/message/263955",
+  "https://www.summitcommunityprograms.com/178/Hot-Summer-Nights-Concert-Series",
+  "https://cityofsummit.org/DocumentCenter/View/8186/Community-Asset-Map-2025-English"
+ ]
+}
