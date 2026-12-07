@@ -3,10 +3,10 @@
  "date": "2026-12-08",
  "drive_file_id": "1qCr_KCDgshHp7mnu7PxRJViJuJjuz9gJ",
  "drive_title": "CAB5CFCD-FC36-45F6-B9F8-943A4716050A.mp4",
- "address": "",
+ "address": "63 Day Ave, Middletown, NJ 07748",
  "town": "Middletown",
  "county": "Monmouth",
- "price": "$890,000",
+ "price": "$899,000",
  "beds": "4",
  "baths": "2.1",
  "cover_facts": "New Construction | 4 Beds | 2.1 Baths",
@@ -20,7 +20,7 @@
   "Patient Zero - Taylor Swift"
  ],
  "song_chart": "Billboard Hot 100 dated Dec 5 2026 (Dracula #8, Santa Tell Me #9, Stupid Song #10, Housewife #12, Patient Zero #22); checker to re-confirm on a current chart page",
- "status": "rendered",
+ "status": "skipped_pending",
  "force_cover_block": true,
  "cover_note": "Probe Dec 4 2026, re-read Dec 7 2026: edit's cover reads NEW CONSTRUCTION / $31,150 / MIDDLETOWN, NJ / 60 MINUTES TO NYC / 4 BEDROOMS | 2.1 BATHROOMS; house number 63 on the porch. $31,150 = 3.5% of $890,000 exactly, so labeled DOWN PAYMENT. Commute line left off the facts line until the Researcher confirms it. Not the same house as the Nov 19 (167 Crestview), Nov 24 ($1,499,999) or Nov 28 (5 BR, $40,215) Middletown tours.",
  "caption_option": 1,
@@ -45,5 +45,8 @@
    "ig": [],
    "tiktok": []
   }
- }
+ },
+ "listing_status": "Checked Dec 7 2026: Sale Pending (not active) at $899,000 (listed Oct 14 2026 at $939,000, cut Nov 5 2026), MLS 22632531, listed by Maureen Yetman, C21 Thomson & Co.; 4 beds, 2 full + 1 half bath, 2,500 sq ft, built 2026.",
+ "listing_source": "https://www.coldwellbankerhomes.com/nj/middletown/63-day-ave/pid_74272891/",
+ "researcher_note": "Likely match (house 63, Middletown 07748, Monmouth, new 2026 build, 4 bd / 2.1 ba) but not photo-confirmed. No $890,000 in the listing's price history ($939,000 then $899,000): $31,150 is 3.5% of $890,000, while 3.5% of $899,000 is $31,465, so the cover number is off. Listing is pending, not active. '60 minutes to NYC' not confirmed: NJT North Jersey Coast Line timetable (eff. Mar 15 2026) shows Middletown to NY Penn about 72 to 81 min; keep the commute line off."
 }
