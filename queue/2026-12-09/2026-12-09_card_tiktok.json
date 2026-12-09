@@ -16,5 +16,7 @@
   "buffer_post_id": "6b17d8c3b410eafd65eaf91d",
   "buffer_due_at": "2026-12-09T12:15:00.000Z"
  },
- "published_at": "2026-12-08T10:15:31.378964+00:00"
+ "published_at": "2026-12-08T10:15:31.378964+00:00",
+ "reported": true,
+ "note": "Still in Buffer after Therm stopped automated posting Dec 8; emailed Therm to delete it in Buffer"
 }
